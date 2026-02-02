@@ -1,0 +1,369 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+body {
+    margin: 0;
+    background-color: #181A3A;
+    width: 100%;
+}
+
+header {
+    background-color: #181A3A;
+    position: fixed;
+    z-index: 100;
+    width: 100%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 25px;
+    top: 0;
+}
+
+#nav2 ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+
+}
+
+#nav2 li {
+    padding: 0px 12px;
+    font-size: 13px;
+    font-family: 'roboto', sans-serif, Arial;
+}
+
+#nav2 a {
+    color: white;
+    text-decoration: none;
+}
+
+#nav2 a:hover {
+    color: burlywood;
+}
+
+#nav3 i {
+    padding: 0px 8px;
+    color: white;
+}
+
+#nav3 i:hover {
+    color: burlywood;
+}
+
+#sec1 {
+    display: flex;
+    align-items: center;
+    background-image: url(./image/barca.jpg);
+    height: 566px;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+}
+
+.bl9 {
+    text-align: center;
+}
+
+.bl9 h1 {
+    color: white;
+    font-size: 55px;
+    margin: 18px 0px;
+    text-shadow: 1px 1px black;
+
+}
+
+.shop-now-btn {
+    background-color: #ffed00;
+    color: #000000;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 50px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    gap: 10px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+
+}
+
+.shop-now-btn:hover {
+    background-color: #f5e400;
+    transform: scale(1.05);
+}
+
+.arrow {
+    font-size: 22px;
+}
+
+.secard {
+    display: flex;
+    justify-content: center;
+}
+
+.card-body p {
+    color: white;
+    font-family: 'Bebas Neue';
+    letter-spacing: 1px;
+}
+
+.card-body h2 {
+    color: #F2CD05;
+    font-family: 'Bebas Neue', sans-serif, Arial;
+    letter-spacing: 1px;
+}
+
+.card {
+    padding: 9px;
+}
+
+.card img {
+    width: 236px;
+    height: 325px;
+    transition: transform 0.2s;
+    justify-content: center;
+}
+
+.card img:hover {
+    transform: scale(1.05);
+
+}
+
+#sec3 {
+    display: flex;
+    align-items: center;
+    background-image: url(./image/spotify-camp-nou-3840x2160-19440.jpg);
+    height: 566px;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+}
+
+footer {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#wnk ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+}
+
+.koja2 ul {
+    display: flex;
+    list-style: none;
+}
+
+.koja2 li {
+    padding: 0px 8px;
+    text-decoration: none;
+}
+
+.koja i {
+    color: white;
+    padding: 0px 8px;
+}
+
+.koja3 p {
+    margin: 0;
+}
+
+.sec4 h1 {
+    background: linear-gradient(90deg, #e0004d, #2f2bd6, #e0004d, #2f2bd6);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 108.5px;
+    font-family: Arial, sans-serif;
+    margin: 20px 0px;
+}
+
+.sec4 hr {
+    border: none;
+    height: 2px;
+    width: 100%;
+    background: linear-gradient(90deg,
+            transparent,
+            #e0004d,
+            #2f2bd6,
+            #e0004d,
+            #2f2bd6,
+            transparent);
+}
+
+/* Media Queries for Responsive Design */
+
+/* Tablet Devices (max-width: 768px) */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        padding: 10px 15px;
+    }
+
+    #nav2 ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin: 10px 0;
+    }
+
+    #nav2 li {
+        padding: 5px 8px;
+        font-size: 11px;
+    }
+
+    #nav3 {
+        margin-top: 10px;
+    }
+
+    #sec1,
+    #sec3 {
+        height: 400px;
+    }
+
+    .bl9 h1 {
+        font-size: 40px;
+    }
+
+    .shop-now-btn {
+        padding: 10px 24px;
+        font-size: 16px;
+    }
+
+    .secard {
+        flex-wrap: wrap;
+        padding: 0 10px;
+    }
+
+    .card {
+        width: 45% !important;
+        margin: 10px;
+    }
+
+    .card img {
+        width: 100%;
+        height: auto;
+    }
+
+    .sec4 h1 {
+        font-size: 60px;
+    }
+
+    .koja2 ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0;
+    }
+
+    .koja2 li {
+        padding: 5px 10px;
+        font-size: 14px;
+    }
+}
+
+/* Mobile Devices (max-width: 480px) */
+@media (max-width: 480px) {
+    nav {
+        padding: 8px 10px;
+    }
+
+    nav>div:first-child img {
+        width: 80px;
+    }
+
+    #nav2 ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 5px;
+    }
+
+    #nav2 li {
+        padding: 5px;
+        font-size: 10px;
+    }
+
+    #nav3 i {
+        padding: 0 5px;
+        font-size: 14px;
+    }
+
+    #sec1,
+    #sec3 {
+        height: 300px;
+        background-position: center;
+    }
+
+    .bl9 h1 {
+        font-size: 28px;
+        margin: 10px 0;
+    }
+
+    .shop-now-btn {
+        padding: 8px 20px;
+        font-size: 14px;
+        letter-spacing: 1px;
+    }
+
+    .arrow {
+        font-size: 18px;
+    }
+
+    .secard {
+        flex-direction: column;
+        align-items: center;
+        padding: 0 5px;
+    }
+
+    .card {
+        width: 90% !important;
+        margin: 10px 0;
+    }
+
+    .card img {
+        width: 100%;
+        height: auto;
+    }
+
+    .card-body h2 {
+        font-size: 20px;
+    }
+
+    .card-body p {
+        font-size: 14px;
+    }
+
+    .sec4 h1 {
+        font-size: 40px;
+    }
+
+    footer {
+        padding: 10px;
+    }
+
+    .koja i {
+        padding: 0 6px;
+        font-size: 18px;
+    }
+
+    .koja2 ul {
+        flex-direction: column;
+        align-items: center;
+        padding: 0;
+        margin: 10px 0;
+    }
+
+    .koja2 li {
+        padding: 5px;
+        font-size: 12px;
+    }
+
+    .koja3 p {
+        font-size: 12px;
+        text-align: center;
+    }
+}
